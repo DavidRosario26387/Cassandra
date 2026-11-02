@@ -1,12 +1,12 @@
 {
-  "updated": "2026-10-26T16:05:01.397637+00:00",
+  "updated": "2026-11-02T19:25:07.874157+00:00",
   "count": 1675,
-  "priced": 1620,
+  "priced": 1619,
   "counts": {
     "PASS (quality)": 1482,
-    "WATCH": 91,
-    "BUY": 89,
-    "WAIT FOR PULLBACK": 7,
+    "BUY": 92,
+    "WATCH": 89,
+    "WAIT FOR PULLBACK": 6,
     "REVIEW (no price)": 6
   }
 }
